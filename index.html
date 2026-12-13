@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal notebook of Alex Morgan — reviews, experiments, projects, and tiny games.">
+  <title>Alex Morgan — Personal Notebook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Alex Morgan home">
+      <span class="brand-mark">AM</span>
+      <span class="brand-name">Alex Morgan</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#feed">Journal</a>
+      <a href="#projects">Projects</a>
+      <a href="#play">Play</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="header-action" type="button" data-open-composer>
+      <span>+</span> New post
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal notebook · 2026</p>
+        <h1 id="hero-title">A place for the<br><em>things worth keeping.</em></h1>
+        <p class="hero-description">Reviews, experiments, half-formed ideas, and tiny games — published from my corner of the internet.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#feed">Explore the journal <span>↘</span></a>
+          <button class="text-button" type="button" data-open-composer>Share something <span>→</span></button>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="sun"></div>
+        <div class="hero-card">
+          <span class="card-index">01</span>
+          <p>Make it useful.<br>Make it interesting.<br>Make it yours.</p>
+        </div>
+        <span class="scribble scribble-one">✦</span>
+        <span class="scribble scribble-two">↗</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Site topics">
+      <div class="ticker-track">
+        <span>Reviews</span><i>✦</i><span>Creative coding</span><i>✦</i><span>Life in progress</span><i>✦</i><span>Mini games</span><i>✦</i><span>Field notes</span><i>✦</i>
+        <span aria-hidden="true">Reviews</span><i aria-hidden="true">✦</i><span aria-hidden="true">Creative coding</span><i aria-hidden="true">✦</i><span aria-hidden="true">Life in progress</span><i aria-hidden="true">✦</i><span aria-hidden="true">Mini games</span><i aria-hidden="true">✦</i><span aria-hidden="true">Field notes</span><i aria-hidden="true">✦</i>
+      </div>
+    </section>
+
+    <section class="feed-section" id="feed" aria-labelledby="feed-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Fresh from the notebook</p>
+          <h2 id="feed-title">Latest notes</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter posts">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="review">Reviews</button>
+          <button class="filter" type="button" data-filter="project">Projects</button>
+          <button class="filter" type="button" data-filter="life">Life</button>
+        </div>
+      </div>
+
+      <div class="feed-layout">
+        <article class="featured-post post-card" data-category="review">
+          <div class="post-art art-review">
+            <div class="vinyl"><span></span></div>
+            <p>RECORD<br>OF THE<br>WEEK</p>
+          </div>
+          <div class="post-content">
+            <div class="post-meta"><span>Review</span><span>8 min read</span></div>
+            <h3>Why I keep coming back to analog sounds</h3>
+            <p>A small essay about scratches, warm distortion, and the imperfect things that make a record feel alive.</p>
+            <div class="post-footer">
+              <time datetime="2026-12-10">Dec 10, 2026</time>
+              <button class="reaction" type="button" data-reaction="music" aria-label="Like this post">♥ <span>24</span></button>
+            </div>
+          </div>
+        </article>
+
+        <div class="post-stack" id="post-stack">
+          <article class="post-card compact" data-category="project">
+            <div class="compact-art art-code" aria-hidden="true">
+              <span>{ }</span>
+            </div>
+            <div class="post-content">
+              <div class="post-meta"><span>Project</span><span>5 min read</span></div>
+              <h3>I built a tiny weather station from scraps</h3>
+              <p>A weekend build with an old sensor, a glowing screen, and an unreasonable amount of patience.</p>
+              <div class="post-footer">
+                <time datetime="2026-12-04">Dec 4, 2026</time>
+                <button class="reaction" type="button" data-reaction="weather" aria-label="Like this post">♥ <span>18</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="post-card compact" data-category="life">
+            <div class="compact-art art-life" aria-hidden="true">
+              <span>ONE<br>THING<br>DAILY</span>
+            </div>
+            <div class="post-content">
+              <div class="post-meta"><span>Life</span><span>3 min read</span></div>
+              <h3>Seven days of noticing ordinary things</h3>
+              <p>What happens when you stop looking for the spectacular and start paying attention to the everyday?</p>
+              <div class="post-footer">
+                <time datetime="2026-11-28">Nov 28, 2026</time>
+                <button class="reaction" type="button" data-reaction="life" aria-label="Like this post">♥ <span>31</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Selected experiments</p>
+          <h2 id="projects-title">Things I've made</h2>
+        </div>
+        <p class="section-note">A rotating collection of useful, strange, and unfinished ideas.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-yellow">
+          <span class="project-number">01</span>
+          <div class="project-icon">◎</div>
+          <h3>Orbit — a focus timer</h3>
+          <p>A gentle timer that turns deep work into a small, satisfying ritual.</p>
+          <span class="project-tag">Web app · 2026</span>
+        </article>
+        <article class="project-card project-blue">
+          <span class="project-number">02</span>
+          <div class="project-icon">⌁</div>
+          <h3>Drift — ambient radio</h3>
+          <p>A browser radio for slow mornings and long nights of focused work.</p>
+          <span class="project-tag">Sound · 2025</span>
+        </article>
+        <article class="project-card project-coral">
+          <span class="project-number">03</span>
+          <div class="project-icon">✦</div>
+          <h3>Little things archive</h3>
+          <p>A growing catalogue of objects, moments, and ideas worth remembering.</p>
+          <span class="project-tag">Archive · Ongoing</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="play-section" id="play" aria-labelledby="play-title">
+      <div class="play-copy">
+        <p class="eyebrow">A tiny distraction</p>
+        <h2 id="play-title">Quick reaction<br><em>challenge</em></h2>
+        <p>Wait for the screen to turn green, then tap as fast as you can. A tiny test of attention.</p>
+        <div class="game-best">Personal best: <strong id="best-time">—</strong></div>
+      </div>
+      <div class="reaction-game" id="reaction-game" role="button" tabindex="0" aria-label="Reaction test game">
+        <div class="game-status">
+          <span id="game-label">TAP TO START</span>
+          <strong id="game-time">0 ms</strong>
+        </div>
+        <div class="game-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-stamp" aria-hidden="true">
+        <span>HELLO</span>
+        <strong>AM</strong>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">About this notebook</p>
+        <h2 id="about-title">Made slowly,<br>shared freely.</h2>
+        <p>I'm Alex — a designer, tinkerer, and enthusiastic collector of interesting things. This site is where I document what I'm learning and making.</p>
+        <a class="text-button" href="mailto:hello@example.com">Say hello <span>↗</span></a>
+      </div>
+      <blockquote>
+        “The best things are often the ones you make just because you want to.”
+      </blockquote>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top">
+      <span class="brand-mark">AM</span>
+      <span class="brand-name">Alex Morgan</span>
+    </a>
+    <p>Made with curiosity · © 2026</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog class="composer" id="composer" aria-labelledby="composer-title">
+    <form method="dialog" id="composer-form">
+      <div class="composer-header">
+        <div>
+          <p class="eyebrow">New notebook entry</p>
+          <h2 id="composer-title">Share something</h2>
+        </div>
+        <button class="close-button" type="button" data-close-composer aria-label="Close composer">×</button>
+      </div>
+      <label for="post-title">Title</label>
+      <input id="post-title" name="title" required maxlength="80" placeholder="Give it a good title">
+      <label for="post-category">Category</label>
+      <select id="post-category" name="category">
+        <option value="review">Review</option>
+        <option value="project">Project</option>
+        <option value="life">Life</option>
+      </select>
+      <label for="post-body">Your note</label>
+      <textarea id="post-body" name="body" required maxlength="240" rows="5" placeholder="What have you been thinking about?"></textarea>
+      <div class="composer-footer">
+        <span id="character-count">0 / 240</span>
+        <button class="button button-primary" type="submit">Publish note <span>↗</span></button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Note published</div>
+  <script src="script.js"></script>
+</body>
+</html>
